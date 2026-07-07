@@ -1,0 +1,59 @@
+/* ---------------- HERO ---------------- */
+.hero { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; padding-top: 7rem; position: relative; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.hero-tag { font-size: clamp(1.1rem, 1.8vw, 1.5rem); color: var(--magenta); margin-bottom: 1.4rem; }
+.hero-title { font-family: var(--ff-display); font-weight: 800; font-size: clamp(2.5rem, 7vw, 6rem); line-height: 0.98; letter-spacing: -0.045em; max-width: 15ch; }
+.hero-title .serif { color: var(--rose-deep); font-weight: 400; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2.4rem; }
+.hero-media { position: relative; height: min(66vh, 620px); }
+.hero-fig { position: absolute; overflow: hidden; border-radius: clamp(1rem, 2vw, 1.8rem); }
+.hero-fig img { width: 100%; height: 100%; object-fit: cover; }
+.hero-fig-1 { top: 0; right: 0; width: 74%; height: 100%; z-index: 1; }
+.hero-fig-2 { bottom: -4%; left: 0; width: 42%; aspect-ratio: 1; z-index: 2; box-shadow: 0 40px 80px -50px rgba(120, 10, 45, 0.6); }
+.hero-scroll { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-media { height: 78vw; order: -1; margin-bottom: 1rem; }
+  .hero-title { font-size: clamp(2.6rem, 11vw, 4.5rem); }
+  .hero-scroll { display: none; }
+  .hero { min-height: auto; padding-bottom: 4rem; }
+}
+
+/* ---------------- MARQUEE band ---------------- */
+.home-marquee { background: var(--bg-rose); color: var(--plum); padding: clamp(1.4rem, 2.5vw, 2.2rem) 0; }
+.home-marquee .marquee-star { background: var(--plum); }
+
+/* ---------------- STATEMENT ---------------- */
+.statement-sec { padding-block: clamp(7rem, 15vw, 16rem); }
+.statement { font-family: var(--ff-serif); font-weight: 400; font-size: clamp(1.9rem, 4.8vw, 4rem); line-height: 1.14; letter-spacing: -0.01em; max-width: 24ch; margin-inline: auto; text-align: center; color: var(--ink); }
+
+/* ---------------- HORIZONTAL COLLECTIONS ---------------- */
+.hscroll { height: 100vh; overflow: hidden; background: var(--plum); color: var(--on-dark); }
+.hscroll-track { display: flex; align-items: center; height: 100%; gap: clamp(1.5rem, 3vw, 3rem); padding-inline: clamp(1.5rem, 6vw, 7rem); width: max-content; }
+.hscroll-intro { flex: 0 0 auto; width: 46vw; max-width: 640px; color: var(--on-dark); }
+.hscroll-intro .h-xl { color: var(--on-dark); }
+.hpanel { flex: 0 0 auto; width: min(42vw, 460px); }
+.hpanel-media { position: relative; overflow: hidden; border-radius: 1.4rem; aspect-ratio: 3 / 4; }
+.hpanel-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--e-out); }
+.hpanel:hover .hpanel-media img { transform: scale(1.06); }
+.hpanel-meta { display: flex; align-items: baseline; justify-content: space-between; margin-top: 1.2rem; gap: 1rem; }
+.hpanel-meta h3 { font-size: clamp(1.5rem, 2.6vw, 2.4rem); color: var(--on-dark); }
+.hpanel-meta span { color: var(--on-dark-soft); font-size: 0.9rem; }
+@media (max-width: 860px) {
+  .hscroll { height: auto; padding-block: 5rem; }
+  .hscroll-track { flex-direction: column; width: 100%; height: auto; padding-inline: 6vw; gap: 3rem; }
+  .hscroll-intro { width: 100%; }
+  .hpanel { width: 100%; }
+}
+
+/* ---------------- FEATURED ---------------- */
+.featured-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.featured-all { font-weight: 600; font-size: 1rem; color: var(--magenta); }
+.featured-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(1.4rem, 3vw, 3rem) clamp(1.4rem, 4vw, 4rem); }
+.featured-item { display: block; }
+.featured-item.i1, .featured-item.i3 { margin-top: clamp(2rem, 7vw, 7rem); }
+.featured-fig { aspect-ratio: 4 / 5; }
+.featured-item.i1 .featured-fig, .featured-item.i2 .featured-fig { aspect-ratio: 3 / 4; }
+.featured-cap { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: 1rem; font-size: 1.05rem; font-weight: 500; }
+.featured-price { color: var(--magenta); font-weight: 700; }
+@media (max-width: 600px) { .featured-grid { grid-template-columns: 1fr; } .featured-item.i1, .featured-item.i3 { margin-top: 0; } }

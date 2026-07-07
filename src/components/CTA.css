@@ -1,0 +1,12 @@
+.cta { position: relative; overflow: hidden; border-radius: 2.5rem; padding: .6rem; background: var(--espresso-2); box-shadow: var(--shadow-soft); }
+.cta .core { position: relative; overflow: hidden; border-radius: 2rem; background: var(--espresso); padding: clamp(3rem, 7vw, 6rem); text-align: center; box-shadow: inset 0 1px 1px rgba(255, 255, 255, .08); }
+.cta .glow { position: absolute; border-radius: 50%; filter: blur(90px); }
+.cta .glow.a { width: 420px; height: 420px; background: rgba(191, 96, 58, .5); top: -150px; left: -90px; }
+.cta .glow.b { width: 380px; height: 380px; background: rgba(126, 144, 112, .4); bottom: -150px; right: -70px; }
+.cta .eyebrow { position: relative; z-index: 2; color: var(--gold); background: rgba(205, 160, 95, .12); border-color: rgba(205, 160, 95, .3); }
+.cta h2 { position: relative; z-index: 2; color: var(--cream); max-width: 18ch; margin: 1.3rem auto; }
+.cta .lead { position: relative; z-index: 2; color: rgba(251, 247, 239, .8); max-width: 46ch; margin-inline: auto; }
+.cta-actions { position: relative; z-index: 2; display: flex; gap: .9rem; justify-content: center; flex-wrap: wrap; margin-top: 2.3rem; }
+.cta .btn-ghost { color: var(--cream); border-color: rgba(251, 247, 239, .25); }
+.cta .btn-ghost .ic { background: rgba(251, 247, 239, .12); }
+.cta .btn-ghost:hover { background: rgba(251, 247, 239, .08); box-shadow: none; }

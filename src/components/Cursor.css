@@ -1,0 +1,16 @@
+.cursor-dot, .cursor-ring {
+  position: fixed; top: 0; left: 0; z-index: var(--z-cursor);
+  pointer-events: none; border-radius: 50%;
+  mix-blend-mode: difference;
+}
+.cursor-dot { width: 8px; height: 8px; background: #fff; }
+.cursor-ring {
+  width: 46px; height: 46px; border: 1.4px solid #fff;
+  display: grid; place-items: center;
+}
+.cursor-label {
+  font-family: var(--ff-ui); font-size: 10px; font-weight: 700; color: #fff;
+  text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap; opacity: 0;
+}
+@media (hover: none), (pointer: coarse) { .cursor-dot, .cursor-ring { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cursor-dot, .cursor-ring { display: none; } }

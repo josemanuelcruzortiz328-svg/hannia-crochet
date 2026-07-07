@@ -1,0 +1,7 @@
+.thread {
+  position: fixed; left: 1.6vw; top: 0; height: 100vh; width: 42px;
+  z-index: var(--z-thread); pointer-events: none; opacity: 0.55;
+}
+.thread path { stroke: var(--rose); fill: none; }
+@media (max-width: 860px) { .thread { display: none; } }
+@media (prefers-reduced-motion: reduce) { .thread { display: none; } }

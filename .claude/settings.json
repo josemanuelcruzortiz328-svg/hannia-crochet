@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"c:\\\\Users\\\\josem\\\\OneDrive\\\\Documentos\\\\WEBSITE DE HANNIA\\\\index.html\")",
+      "PowerShell(\"Abriendo en el navegador...\")",
+      "mcp__playwright__browser_resize",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_close",
+      "Bash([ -f \"$f\" ])",
+      "WebFetch(domain:www.pexels.com)",
+      "PowerShell(Start-Process \"http://localhost:8777/index.html\")",
+      "PowerShell(\"abriendo en navegador\")",
+      "Bash(npm -v)",
+      "Bash(echo \"npm: $\\(npm -v 2>&1\\)\")",
+      "Bash(npm ping *)",
+      "PowerShell(Start-Process \"http://localhost:5173/\")",
+      "PowerShell(\"abriendo proyecto React en el navegador\")",
+      "Bash(rm -f 'c:/Users/josem/OneDrive/Documentos/WEBSITE DE HANNIA/*.jpeg')",
+      "Bash(rm -rf 'c:/Users/josem/OneDrive/Documentos/WEBSITE DE HANNIA/.playwright-mcp')",
+      "Bash(curl -s -o /dev/null -w \"localhost:5173 -> HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Skill(impeccable)",
+      "Skill(impeccable:*)",
+      "Bash(node \"C:/Users/josem/.claude/skills/impeccable/scripts/context.mjs\")",
+      "Bash(cloudflared --version)",
+      "Bash(ngrok version *)",
+      "Bash(ssh -V)",
+      "Bash(npx --version)",
+      "Bash(curl -s -L -o /tmp/tun.html -w \"HTTP %{http_code}\\\\n\" \"https://41571d691a219f.lhr.life/\")",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"JS asset -> HTTP %{http_code}  \\(%{size_download} bytes\\)\\\\n\" \"https://41571d691a219f.lhr.life/assets/index-M3IvrJf2.js\")",
+      "Bash(git --version)",
+      "Bash(netlify --version)",
+      "Bash(surge --version)",
+      "Bash(wrangler --version)",
+      "PowerShell(Start-Process notepad.exe \"C:\\\\Users\\\\josem\\\\OneDrive\\\\Documentos\\\\WEBSITE DE HANNIA\\\\github-token.txt\")",
+      "PowerShell(\"abierto\")"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+/* shared page scaffold */
+.page { padding-top: clamp(8rem, 15vh, 12rem); padding-bottom: clamp(4rem, 8vw, 8rem); min-height: 60vh; }
+.page-head { margin-bottom: clamp(3rem, 6vw, 6rem); }
+.page-title { font-family: var(--ff-display); font-weight: 800; font-size: clamp(3.4rem, 14vw, 11rem); line-height: 0.86; letter-spacing: -0.05em; }
+.page-lead { margin-top: 1.7rem; max-width: 46ch; }

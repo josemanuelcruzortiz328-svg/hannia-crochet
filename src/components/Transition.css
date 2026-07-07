@@ -1,0 +1,3 @@
+.pt { position: fixed; inset: 0; z-index: var(--z-transition); display: flex; pointer-events: none; }
+.pt-panel { flex: 1; background: var(--rose); transform: scaleY(0); }
+.pt-panel:nth-child(even) { background: var(--rose-deep); }

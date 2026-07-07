@@ -1,0 +1,8 @@
+.preloader { position: fixed; inset: 0; z-index: var(--z-preloader); }
+.pre-panels { position: absolute; inset: 0; display: flex; }
+.pre-panel { flex: 1; background: var(--plum); }
+.pre-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; }
+.pre-word { overflow: hidden; font-family: var(--ff-display); font-weight: 800; font-size: clamp(3.5rem, 13vw, 9rem); color: var(--on-dark); line-height: 1; letter-spacing: -0.04em; }
+.pre-word .char { display: inline-block; }
+.pre-count { font-family: var(--ff-ui); font-weight: 600; font-size: 0.85rem; letter-spacing: 0.28em; color: var(--rose); font-variant-numeric: tabular-nums; text-transform: uppercase; }
+.pre-count span { color: var(--on-dark-soft); }

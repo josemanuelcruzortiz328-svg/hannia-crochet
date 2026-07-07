@@ -1,0 +1,23 @@
+.taller-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.taller-visual { position: relative; }
+.taller-visual .frame .inner { aspect-ratio: 4 / 5; }
+.taller-visual .seal {
+  position: absolute; bottom: -26px; right: -22px; width: 132px; height: 132px; border-radius: 50%;
+  background: var(--sage); color: var(--cream); display: grid; place-content: center; text-align: center;
+  font-family: var(--ff-d); box-shadow: var(--shadow-card); border: 5px solid var(--cream); padding: 1rem;
+}
+.taller-visual .seal b { font-size: 2rem; display: block; line-height: 1; }
+.taller-visual .seal span { font-family: var(--ff-u); font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; }
+
+.manifesto { font-family: var(--ff-d); font-size: clamp(1.5rem, 2.9vw, 2.35rem); line-height: 1.34; letter-spacing: -.01em; margin-top: 1.5rem; }
+.manifesto .word { display: inline-block; }
+
+.sign { display: flex; align-items: center; gap: 1rem; margin-top: 2.2rem; }
+.sign .sig { font-family: var(--ff-d); font-style: italic; font-size: 1.8rem; color: var(--clay); }
+.sign .who b { display: block; font-size: .95rem; color: var(--ink); font-weight: 600; }
+.sign .who span { font-size: .84rem; color: var(--ink-soft); }
+
+@media (max-width: 840px) {
+  .taller-grid { grid-template-columns: 1fr; }
+  .taller-visual { max-width: 400px; }
+}

@@ -1,0 +1,17 @@
+.proc-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.proc-sticky { position: sticky; top: 16vh; }
+.proc-sticky h2 { margin: 1.2rem 0 1.3rem; }
+.proc-line { height: 5px; border-radius: 100px; background: var(--sand-2); overflow: hidden; margin-top: 2rem; }
+.proc-line .fill { height: 100%; background: linear-gradient(90deg, var(--clay), var(--gold)); transform: scaleX(0); transform-origin: left; border-radius: 100px; }
+
+.steps { display: flex; flex-direction: column; gap: 1.1rem; }
+.step { padding: .5rem; border-radius: var(--r-out); background: var(--sand); border: 1px solid var(--line-2); box-shadow: var(--shadow-card); }
+.step .core { display: grid; grid-template-columns: auto 1fr; gap: 1.4rem; padding: 1.5rem; border-radius: var(--r-in); background: var(--paper); box-shadow: var(--hi-inset); align-items: center; }
+.step .n { font-family: var(--ff-d); font-style: italic; font-size: 2.3rem; color: var(--clay); line-height: 1; }
+.step h3 { font-size: 1.35rem; margin-bottom: .35rem; }
+.step p { color: var(--ink-soft); font-size: .96rem; }
+
+@media (max-width: 840px) {
+  .proc-grid { grid-template-columns: 1fr; }
+  .proc-sticky { position: static; }
+}
